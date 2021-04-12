@@ -19,12 +19,12 @@
   * Open Example Project
 * You can click any of these, but an example project could let you figure out the environment
 * To simulate things (what we will do most of the time in development, press this button:
-![Simulation Button](https://imgur.com/wD7wvyr)
+![Simulation Button](https://i.imgur.com/wD7wvyr.png)
 * This will open up your standard waveforms, similar to whats possible in almost all HDL IDEs
 
 ### Sources Window:
  * Vivado displays sources like this:
-![Source Heirarchy](https://imgur.com/v66vJZm)
+![Source Heirarchy](https://i.imgur.com/v66vJZm.png)
  * The top level files instantiate the nested ones, it looks confusing at first but its pretty simple once you interact with it a bit.
  * If you Right click > "Set Used In" You can select simulation or synthesis, this is how you create testbenches by making them only used in simulation.
 
